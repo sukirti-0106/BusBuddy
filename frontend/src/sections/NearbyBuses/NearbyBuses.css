@@ -1,0 +1,50 @@
+.nearby-section{
+  background:#0b0f24;
+  padding:30px 0;
+}
+
+.nearby-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.nearby-card{
+  background:#161b3d;
+  border-radius:20px;
+  padding:22px;
+  border:1px solid rgba(255,255,255,0.08);
+
+  transition:0.3s;
+}
+
+.nearby-card:hover{
+  transform:translateY(-5px);
+}
+
+.nearby-card h4{
+  color:white;
+  margin-bottom:10px;
+}
+
+.nearby-card p{
+  color:#b8bfdc;
+  margin-bottom:15px;
+}
+
+.eta-badge{
+  background:rgba(0,212,255,0.15);
+  color:#00d4ff;
+
+  padding:8px 14px;
+  border-radius:30px;
+  font-size:0.9rem;
+}
+
+@media(max-width:768px){
+
+  .nearby-grid{
+    grid-template-columns:1fr;
+  }
+
+}

@@ -1,0 +1,53 @@
+.welcome-section{
+  padding: 30px 0;
+  background: #0b0f24;
+}
+
+.welcome-card{
+  background: linear-gradient(
+    135deg,
+    #161b3d,
+    #232b63
+  );
+
+  border-radius: 20px;
+  padding: 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.welcome-title{
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.welcome-text{
+  color: #b8bfdc;
+  margin: 0;
+}
+
+.welcome-badge{
+  background: rgba(0,212,255,0.15);
+  color: #00d4ff;
+
+  padding: 10px 18px;
+  border-radius: 50px;
+
+  font-weight: 600;
+}
+
+@media(max-width:768px){
+
+  .welcome-card{
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+}

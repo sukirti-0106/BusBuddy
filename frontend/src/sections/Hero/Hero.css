@@ -1,0 +1,250 @@
+/* ── Hero Section ── */
+.hero-section {
+  min-height: 100vh;
+  position: relative;
+  overflow: visible;
+  color: white;
+  padding-bottom: 80px;
+  background: linear-gradient(135deg, #0b1026, #161b3d, #232b63);
+}
+
+/* ── Full background bus image ── */
+.hero-bg-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hero-bus-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+  opacity: 0.35;                      /* dim so text stays readable */
+  animation: floatBus 5s ease-in-out infinite;
+}
+
+/* ── Dark gradient overlay ── */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    105deg,
+    rgba(11, 16, 38, 0.92) 0%,       /* solid dark on left where text is */
+    rgba(11, 16, 38, 0.60) 50%,
+    rgba(11, 16, 38, 0.20) 100%       /* more transparent on right */
+  );
+}
+
+/* Ambient glow blobs */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #6d5dfc;
+  top: -150px;
+  right: -100px;
+  filter: blur(180px);
+  opacity: .20;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: #00d4ff;
+  bottom: -120px;
+  left: -100px;
+  filter: blur(160px);
+  opacity: .15;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ── Container sits above overlay ── */
+.hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Badge ── */
+.hero-badge {
+  display: inline-block;
+  background: rgba(109, 93, 252, 0.20);
+  border: 1px solid rgba(109, 93, 252, 0.45);
+  color: #c4b5fd;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  letter-spacing: 0.04em;
+}
+
+/* ── Title ── */
+.hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 0;
+}
+
+.hero-title span {
+  background: linear-gradient(90deg, #00d4ff, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ── Body text ── */
+.hero-text {
+  color: #d1d8ff;
+  font-size: 1.1rem;
+  max-width: 480px;
+  margin: 20px 0 30px;
+  line-height: 1.7;
+}
+
+/* ── Buttons ── */
+.hero-btn-primary {
+  background: linear-gradient(90deg, #6d5dfc, #00d4ff);
+  border: none;
+  color: white;
+  border-radius: 50px;
+  padding: 14px 30px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.hero-btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(109, 93, 252, 0.45);
+  color: white;
+}
+
+.hero-btn-secondary {
+  border: 1px solid rgba(255, 255, 255, .35);
+  color: white;
+  border-radius: 50px;
+  padding: 14px 30px;
+  font-weight: 600;
+  transition: .3s;
+  background: rgba(255,255,255,0.05);
+}
+
+.hero-btn-secondary:hover {
+  background: rgba(255, 255, 255, .12);
+  color: white;
+}
+
+/* ── Trust strip ── */
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.trust-avatars {
+  display: flex;
+  font-size: 1.4rem;
+}
+
+.trust-avatars span {
+  margin-right: -6px;
+}
+
+.trust-stars {
+  color: #f59e0b;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+.trust-text {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+/* ── Floating Cards ── */
+.floating-card {
+  position: absolute;
+  background: rgba(255, 255, 255, .08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, .12);
+  padding: 14px 22px;
+  border-radius: 16px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+}
+
+.eta-card {
+  top: 28%;
+  right: 10%;
+}
+
+.eta-value {
+  color: #22c55e;
+  margin-left: 6px;
+  font-size: 1.1rem;
+}
+
+.gps-card {
+  bottom: 28%;
+  right: 5%;
+}
+
+/* ── Bus float animation ── */
+@keyframes floatBus {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-18px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ── Mobile ── */
+@media (max-width: 992px) {
+  .hero-bus-bg {
+    object-position: center center;
+    opacity: 0.18;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(11, 16, 38, 0.88) 0%,
+      rgba(11, 16, 38, 0.75) 100%
+    );
+  }
+
+  .hero-title {
+    font-size: 2.6rem;
+    text-align: center;
+  }
+
+  .hero-text {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-badge {
+    display: block;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    text-align: center;
+  }
+
+  .hero-trust {
+    justify-content: center;
+  }
+}

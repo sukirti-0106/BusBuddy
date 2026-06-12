@@ -1,0 +1,83 @@
+.recent-section {
+  background: #0b0f24;
+  padding: 25px 0 50px;
+}
+
+.recent-title {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.recent-card {
+  background: #161b3d;
+  border-radius: 16px;
+  padding: 20px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.recent-card:hover {
+  transform: translateY(-3px);
+}
+
+.recent-card h5 {
+  color: white;
+  margin-bottom: 5px;
+  font-size: 1rem;
+}
+
+.recent-card p {
+  color: #9aa3c7;
+  margin: 0;
+}
+
+.track-btn {
+  background: linear-gradient(
+    135deg,
+    #00d4ff,
+    #6d5dfc
+  );
+
+  border: none;
+  color: white;
+
+  padding: 10px 18px;
+  border-radius: 10px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.track-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+
+  .recent-card {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .track-btn {
+    width: 100%;
+  }
+
+}

@@ -1,0 +1,97 @@
+.activebus-section{
+  padding: 20px 0 30px;
+  background: #0b0f24;
+}
+
+.section-heading{
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.activebus-card{
+  background: #161b3d;
+
+  border-radius: 20px;
+  padding: 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.bus-number{
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.bus-route{
+  color: #b8bfdc;
+  margin-top: 6px;
+}
+
+.bus-right{
+  display: flex;
+  gap: 50px;
+}
+
+.bus-info{
+  display: flex;
+  flex-direction: column;
+}
+
+.bus-info span{
+  color: #9aa3c7;
+  font-size: 0.9rem;
+}
+
+.bus-info strong{
+  color: white;
+  margin-top: 4px;
+}
+
+.status-live{
+  color: #22c55e !important;
+}
+.track-live-btn{
+  background: linear-gradient(
+    135deg,
+    #00d4ff,
+    #6d5dfc
+  );
+
+  color: white;
+  text-decoration: none;
+
+  padding: 12px 18px;
+  border-radius: 10px;
+
+  font-weight: 600;
+
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.track-live-btn:hover{
+  transform: translateY(-2px);
+  color: white;
+}
+
+@media(max-width:768px){
+
+  .activebus-card{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .bus-right{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}

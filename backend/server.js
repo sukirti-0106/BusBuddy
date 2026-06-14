@@ -5,6 +5,8 @@ const http = require("http");
 const { Server } = require("socket.io");
 
 const connectDB = require("./config/db");
+const authRoutes = require("./routes/authRoutes");
+const passengerRoutes = require("./routes/passengerRoutes");
 
 const busRoutes = require("./routes/busRoutes");
 const routeRoutes = require("./routes/routeRoutes");
@@ -43,6 +45,8 @@ app.get("/", (req, res) => {
     message: "BusBuddy Backend Running Successfully",
   });
 });
+app.use("/api/auth", authRoutes);
+app.use("/api/passenger", passengerRoutes);
 
 app.use("/api/bus", busRoutes);
 
